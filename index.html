@@ -10,6 +10,12 @@
 <meta property="og:description" content="Andrea Varchetta, capogruppo consiliare M5S a Quarto: salario minimo comunale, servizi sociali, legalità, cultura e ascolto dei cittadini dei Campi Flegrei. Sportello WhatsApp 081 066 9769.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://www.andreavarchetta.it/andrea-varchetta.jpg">
+<meta property="og:url" content="https://www.andreavarchetta.it/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.andreavarchetta.it/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Andrea Varchetta","jobTitle":"Capogruppo consiliare M5S, Consigliere comunale di Quarto","url":"https://www.andreavarchetta.it/","email":"info@andreavarchetta.it","telephone":"+390810669769","address":{"@type":"PostalAddress","addressLocality":"Quarto","postalCode":"80010","addressCountry":"IT"},"sameAs":["https://www.facebook.com/AndreaVarchettaM5S","https://www.instagram.com/andrea.varchetta","https://whatsapp.com/channel/0029VbEevWyKmCPY8x6Uyb3V"]}</script>
+
 <!-- Tailwind CSS CDN -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
@@ -584,7 +590,7 @@ AV
 <a href="#contatti" class="hover:text-white transition">Contatti</a>
 </div>
 <div class="text-xs text-slate-500 text-center md:text-right">
-© 2026 Andrea Varchetta. Tutti i diritti riservati.<br>Portale di partecipazione civica per il Comune di Quarto ed i Campi Flegrei.
+© 2026 Andrea Varchetta. Tutti i diritti riservati.<br>Portale di partecipazione civica per il Comune di Quarto ed i Campi Flegrei.<br><a href="privacy.html" class="underline hover:text-white">Privacy e cookie</a>
 </div>
 </div>
 </footer>
@@ -640,6 +646,14 @@ percentSpan.classList.remove('hidden');
 
 document.getElementById('poll-voted-msg').classList.remove('hidden');
 }
+</script>
+<div id="cookie-banner" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:max-w-md z-[60] bg-slate-900 text-slate-200 p-5 rounded-2xl shadow-2xl border border-white/10 hidden">
+<p class="text-sm mb-4">Questo sito usa solo strumenti tecnici necessari al funzionamento e alla gestione delle richieste inviate tramite i moduli. Dettagli nella <a href="privacy.html" class="underline text-white font-semibold">privacy e cookie policy</a>.</p>
+<button onclick="acceptCookies()" class="bg-brand-600 hover:bg-brand-700 text-white font-semibold px-5 py-2.5 rounded-lg w-full">Ho capito</button>
+</div>
+<script>
+function acceptCookies(){try{localStorage.setItem('cookie-ok','1')}catch(e){}document.getElementById('cookie-banner').classList.add('hidden')}
+try{if(!localStorage.getItem('cookie-ok'))document.getElementById('cookie-banner').classList.remove('hidden')}catch(e){}
 </script>
 </body>
 </html>
